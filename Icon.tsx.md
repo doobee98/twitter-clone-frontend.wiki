@@ -1,7 +1,5 @@
-인터페이스 문서
-
 ## Icon (`src/components/base/Icon.tsx`)
-아이콘 컴포넌트의 사용법을 규정해 둔 Interface입니다. `src/utils/iconUtils.ts`와 함께 사용합니다.
+아이콘 컴포넌트의 사용법을 규정해 둔 Component Interface입니다. `src/utils/iconUtils.ts`와 함께 사용합니다.
 
 ### props
 * **iconType** (BasicType | HighlightType): 아이콘의 모양을 결정합니다.
