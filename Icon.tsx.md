@@ -31,7 +31,7 @@ const highlightRecord = {
   [HighlightType.PROFILE]: [BsPersonFill, BsPerson],
   [HighlightType.LIKE]: [RiHeartLine, RiHeartFill],
 
-  [HighlightType.CHECKBOX]: [GrCheckboxSelected, GrCheckbox],
+  [HighlightType.CHECKBOX]: [GrCheckboxSelected, GrCheckbox], // HighlightType은 두 개의 아이콘을 필요로 합니다.
 };
 ```
 
