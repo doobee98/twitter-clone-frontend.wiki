@@ -11,6 +11,7 @@
 1. [react-icons](https://react-icons.github.io/react-icons/)에서 추가할 아이콘의 이름을 검색합니다.  
 여기에서는 예시로 CheckBox라는 이름의 HighlightType 아이콘을 만든다고 가정하겠습니다.  
 클릭했을 때는 GrCheckboxSelected를, 클릭되지 않았을 때는 GrCheckbox를 사용하겠습니다.
+
 2. `src/utils/iconUtils.ts`의 BasicType 또는 HighlightType Enum에, 추가할 아이콘의 이름을 정의합니다.
 ```typescript
 export enum HighlightType {
@@ -21,6 +22,7 @@ export enum HighlightType {
   CHECKBOX = 'highlight-checkbox',  // 여기와 같이 추가합니다.
 }
 ```
+
 3. 실제로 어떤 아이콘을 렌더링 할 것인지, basicRecord나 highlightRecord에 입력합니다.
 ```typescript
 // [Icon when highlighted state, Icon when basic state]
@@ -32,6 +34,7 @@ const highlightRecord = {
   [HighlightType.CHECKBOX]: [GrCheckboxSelected, GrCheckbox],
 };
 ```
+
 4. 이제 iconType을 지정했으니, Icon 컴포넌트를 사용할 수 있습니다.
 ```typescript
 // styled-component와 함께 사용해서 IconWrapper에 스타일을 지정할 수 있습니다.
