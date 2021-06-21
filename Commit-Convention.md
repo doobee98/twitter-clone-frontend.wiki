@@ -17,7 +17,7 @@
 <\n>
 ```
 
-- <Commit type> : 대문자로 작성합니다. commit이 코드에 어떤 변화를 주었는지를 대표하는 type입니다.
+- Commit type : 대문자로 작성합니다. commit이 코드에 어떤 변화를 주었는지를 대표하는 type입니다.
 
 - (최상단 경로) : /src의 하위에서 최상단을 의미합니다. 변경된 기능을 summary를 통해 쉽게 예상가능하도록 합니다.
   - /src/componenets/base/icon.tsx의 경우 (components)가 됩니다.
