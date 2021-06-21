@@ -59,6 +59,21 @@
   - Template:  웹 페이지 전반적으로 사용하는 레이아웃 정의하는 element
     - ex. PageTemplate, ContentTemplate
 
+- CSS Style은 styled component 사용
+  ```jsx
+  const ContentWrapper = styled.main`
+    position: relative;
+    margin-right: 10px;
+    flex-basis: auto;
+    flex-grow: 1;
+    flex-shrink: 1;
+  
+    display: flex;
+  `;
+  ```
+
+
+
 - 공통으로 사용되는 component들은 base에 정리하여 사용
   - Button, Dropdown, ...
 
