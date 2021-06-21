@@ -6,6 +6,7 @@
 * **isHighlighted** (boolean?): iconType이 HighlightType일 경우에만 사용됩니다. 이 값이 true일 경우 Highlight된 Icon이 렌더링됩니다.
 * **iconSize** (number?): 아이콘의 크기를 pixel로 지정합니다. 기본값은 20(px)입니다.
 * **iconStyle** (CSSProperties?): 아이콘 자체에 대한 custom style을 지정합니다. IconWrapper의 스타일과 다릅니다.
+* **onClick** ((event) => void?): HTML div tag의 onClick입니다.
 
 ### how to add a new icon
 1. [react-icons](https://react-icons.github.io/react-icons/)에서 추가할 아이콘의 이름을 검색합니다.  
