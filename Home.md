@@ -27,7 +27,7 @@ src
 - components : 리액트 컴포넌트들을 구현하는 디렉토리
 - config
 - hooks: 커스텀 훅
-- models: 
+- models: 값(user, tweet)들의 interface 규정
 - modules: 상태관리
 - pages: 페이지들 구현
 - resources: 자원 ex 이미지
