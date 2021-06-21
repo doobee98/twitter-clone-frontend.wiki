@@ -7,3 +7,4 @@ Interface & Library
 * [Dropdown component](https://github.com/doobee98/twitter-clone-frontend/wiki/Dropdown.tsx)
 * [Custom Hooks](https://github.com/doobee98/twitter-clone-frontend/wiki/hooks)
 * [utils](https://github.com/doobee98/twitter-clone-frontend/wiki/utils)
+* [PR Convention](https://github.com/doobee98/twitter-clone-frontend/wiki/Pull-Request-Convention)
