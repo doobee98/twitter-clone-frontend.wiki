@@ -1,4 +1,4 @@
-인터페이스 & 라이브러리 문서
+Interface & Library
 ---
 * [Icon component](https://github.com/doobee98/twitter-clone-frontend/wiki/Icon.tsx)
 * [Button component](https://github.com/doobee98/twitter-clone-frontend/wiki/Button.tsx)
