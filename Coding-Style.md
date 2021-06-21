@@ -59,7 +59,10 @@
   - Template:  웹 페이지 전반적으로 사용하는 레이아웃 정의하는 element
     - ex. PageTemplate, ContentTemplate
 
-- 공통적인 요소들은 util로 정리하여 enum으로 접근하도록
+- 공통으로 사용되는 component들은 base에 정리하여 사용
+  - Button, Dropdown, ...
+
+- 공통적인 요소들은 util로 정리하여 enum으로 접근하도록해서 사용
 
   - ex
 
