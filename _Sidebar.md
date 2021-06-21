@@ -9,5 +9,5 @@ Interface & Library
   * [Icon component](https://github.com/doobee98/twitter-clone-frontend/wiki/Icon.tsx)
   * [Button component](https://github.com/doobee98/twitter-clone-frontend/wiki/Button.tsx)
   * [Dropdown component](https://github.com/doobee98/twitter-clone-frontend/wiki/Dropdown.tsx)
-  * [Custom Hooks](https://github.com/doobee98/twitter-clone-frontend/wiki/hooks)
+* [Custom Hooks](https://github.com/doobee98/twitter-clone-frontend/wiki/hooks)
 * [utils](https://github.com/doobee98/twitter-clone-frontend/wiki/utils)
