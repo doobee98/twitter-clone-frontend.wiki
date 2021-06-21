@@ -2,7 +2,9 @@
 
 ![image](https://user-images.githubusercontent.com/19660039/122726866-62966580-d2b1-11eb-8080-2f7f7d9c54dc.png)
 
-https://github.com/doobee98/twitter-clone-frontend.git 으로부터 git clone을 수행한다. 수행결과로 'twitter-clone-frontend' 폴더가 생성될 것이다. 이후의 작업은 해당 폴더에서 진행한다.
+`$ git clone https://github.com/doobee98/twitter-clone-frontend.git`
+
+수행결과로 'twitter-clone-frontend' 폴더가 생성될 것이다. 이후의 작업은 해당 폴더에서 진행한다.
 
 
 ### 2. install packages & libraries
