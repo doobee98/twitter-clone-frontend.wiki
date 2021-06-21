@@ -1,5 +1,4 @@
-- 기본적 coding convention은 airbnb javascript style 사용
-  - eslint 통해 airbnb style 적용
+- 기본적 coding convention은 eslint airbnb 사용
 
 - import시 상대경로를 기준으로
 
@@ -11,7 +10,7 @@
 
 - Arrow function expression(화살표 함수) `() => {}` 를 사용
 
-  - `function() {}` 은 지양합시다
+  - `function() {}`은 최대한 지양
   - 함수형 컴포넌트 또한 화살표 함수 사용 
 
   ```jsx
@@ -27,9 +26,9 @@
 - Props 관련
 
   1. 컴포넌트 바로 위에 선언하고, 이름은 `${컴포넌트이름}Props` 로 통일 
-     (스타일 Props도 똑같이!)
-  2. `interface`로 쓰기 (type은 상속이 안되지만 인터페이스는 됨!)
-  3. children은 interface에 명시적으로 선언하지 않도록
+     (styled-component의 Props도 똑같이!)
+  2. `interface`로 쓰기 (type은 상속이 안되지만 인터페이스는 되기 때문)
+  3. children은 interface에 명시적으로 선언하지 않는다 (기본 props에 포함되므로)
 
   ```jsx
   interface ItemProps {
