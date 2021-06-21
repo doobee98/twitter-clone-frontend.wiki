@@ -1,5 +1,6 @@
 Interface & Library
 ---
+* [Setting](https://github.com/doobee98/twitter-clone-frontend/wiki/Setting)
 * [Commit Convention](https://github.com/doobee98/twitter-clone-frontend/wiki/Commit-Convention)
 * [Icon component](https://github.com/doobee98/twitter-clone-frontend/wiki/Icon.tsx)
 * [Button component](https://github.com/doobee98/twitter-clone-frontend/wiki/Button.tsx)
