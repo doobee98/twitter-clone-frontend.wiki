@@ -8,7 +8,7 @@
 * **defaultValue** (string?): input에 넣을 기본 입력값을 받습니다. 없을 경우 기본 값은 ''입니다.
 
 ### returns
-* [value, onChangeValue, setValue]가 반환됩니다.
+* [**value, onChangeValue, setValue**]가 반환됩니다.
 
 
 ### example
