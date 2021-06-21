@@ -16,7 +16,7 @@ https://github.com/doobee98/twitter-clone-frontend.git 으로부터 git clone을
 
 ## eslint
 - **eslint 익스텐션 설치**
-vscode의 ExTENSIONS에서 eslint를 설치, Enable한다.
+vscode의 Extensions에서 eslint를 설치, Enable한다.
 ![image](https://user-images.githubusercontent.com/19660039/122727865-79898780-d2b2-11eb-9836-97a4659bc792.png)
 
 - **프로젝트에서 eslint 설치**
