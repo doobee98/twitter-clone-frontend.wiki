@@ -7,7 +7,7 @@ https://github.com/doobee98/twitter-clone-frontend.git 으로부터 git clone을
 
 ### 2. install packages & libraries
 
-``` yarn start ``` 를 통해서 본 프로젝트를 진행하며 필요한 패키지와 라이브러리를 설치한다. 이 때 tsconfig.json파일이 생성되는데 ```"baseURL": "./src",```` 코드를 추가해주면 ```./src```를 절대 경로로 가진다.
+``` yarn start ``` 를 통해서 본 프로젝트를 진행하며 필요한 패키지와 라이브러리를 설치한다. 이 때 tsconfig.json파일이 생성되는데 ```"baseURL": "./src",``` 코드를 추가해주면 ```./src```를 절대 경로로 가진다.
 
 
 ### 3. coding convention : eslint && prettier
