@@ -84,7 +84,8 @@ useTitle(`${user.username} (@${user.user_id})`);
 ```typescript
 useDebouncePreset(
   () => {
-    dispatch(clearSearchResult());  // 검색 창의 keyword가 변경될 경우 searchResult는 바로 clear되어야 하기 때문에, preset을 사용합니다.
+    // 검색 창의 keyword가 변경될 경우 searchResult는 바로 clear되어야 하기 때문에, preset을 사용합니다.
+    dispatch(clearSearchResult());
   },
   () => {
     if (!keyword) return;
